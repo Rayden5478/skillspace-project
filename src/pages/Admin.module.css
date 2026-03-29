@@ -1,0 +1,210 @@
+.container {
+  min-height: 100vh;
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.header {
+  background-color: #f5f5f5;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 600;
+  color: #000000;
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;
+  gap: 15px;
+}
+
+.navLink {
+  color: #666666;
+  text-decoration: none;
+  padding: 6px 12px;
+}
+
+.navLinkActive {
+  color: #000000;
+  text-decoration: none;
+  padding: 6px 12px;
+  font-weight: 500;
+}
+
+.navLink:hover {
+  color: #000000;
+}
+
+.main {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.title {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #000000;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  color: #666666;
+}
+
+.message {
+  background: #e0ffe0;
+  color: #00aa00;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  text-align: center;
+  border: 1px solid #aaffaa;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.statCard {
+  background: #f5f5f5;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 15px;
+  text-align: center;
+}
+
+.statCard h3 {
+  font-size: 14px;
+  color: #666666;
+  margin-bottom: 8px;
+}
+
+.statCard p {
+  font-size: 28px;
+  font-weight: 600;
+  color: #000000;
+}
+
+.filterBar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.filterBar button {
+  background: #f5f5f5;
+  border: 1px solid #cccccc;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  color: #666666;
+}
+
+.filterBar button.activeFilter {
+  background: #e0e0e0;
+  color: #000000;
+  border-color: #aaaaaa;
+}
+
+.filterBar button:hover {
+  background: #e0e0e0;
+}
+
+.applicationsTable {
+  overflow-x: auto;
+  background: #f5f5f5;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+th {
+  background: #e8e8e8;
+  font-weight: 600;
+  color: #000000;
+}
+
+td {
+  color: #333333;
+}
+
+.statusBadge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.statusNew {
+  background: #ffe0e0;
+  color: #cc0000;
+}
+
+.statusProgress {
+  background: #fff0e0;
+  color: #cc8800;
+}
+
+.statusCompleted {
+  background: #e0ffe0;
+  color: #00aa00;
+}
+
+.statusSelect {
+  padding: 6px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.pagination button {
+  background: #e0e0e0;
+  border: 1px solid #cccccc;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  color: #000000;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pagination button:hover:not(:disabled) {
+  background: #d0d0d0;
+}

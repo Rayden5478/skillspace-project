@@ -1,0 +1,218 @@
+.container {
+  min-height: 100vh;
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.header {
+  background-color: #f5f5f5;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 600;
+  color: #000000;
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;
+  gap: 15px;
+}
+
+.navLink {
+  color: #666666;
+  text-decoration: none;
+  padding: 6px 12px;
+}
+
+.navLinkActive {
+  color: #000000;
+  text-decoration: none;
+  padding: 6px 12px;
+  font-weight: 500;
+}
+
+.navLink:hover {
+  color: #000000;
+}
+
+.main {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.card {
+  background: #f5f5f5;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 30px;
+}
+
+.title {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #000000;
+  text-align: center;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  color: #666666;
+}
+
+.message {
+  background: #e0ffe0;
+  color: #00aa00;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  text-align: center;
+  border: 1px solid #aaffaa;
+}
+
+.error {
+  background: #ffeeee;
+  color: #cc0000;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  text-align: center;
+  border: 1px solid #ffcccc;
+}
+
+.profileInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.infoRow {
+  display: flex;
+  align-items: flex-start;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 12px 0;
+}
+
+.infoRow label {
+  width: 120px;
+  flex-shrink: 0;
+  font-weight: 500;
+  color: #333333;
+  line-height: 1.4;
+}
+
+.infoRow p {
+  flex: 1;
+  margin: 0;
+  color: #000000;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.editBtn {
+  background: #e0e0e0;
+  color: #000000;
+  padding: 10px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 20px;
+  width: 100%;
+  font-size: 14px;
+}
+
+.editBtn:hover {
+  background: #d0d0d0;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.formGroup label {
+  font-weight: 500;
+  color: #333333;
+}
+
+.formGroup input {
+  padding: 10px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-size: 14px;
+  background: #ffffff;
+  color: #000000;
+}
+
+.formGroup input:focus {
+  outline: none;
+  border-color: #888888;
+}
+
+.formButtons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.saveBtn {
+  flex: 1;
+  background: #e0e0e0;
+  color: #000000;
+  padding: 10px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.cancelBtn {
+  flex: 1;
+  background: #f5f5f5;
+  color: #666666;
+  padding: 10px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.saveBtn:hover {
+  background: #d0d0d0;
+}
+
+.cancelBtn:hover {
+  background: #e0e0e0;
+  color: #000000;
+}
+
+@media (max-width: 480px) {
+  .infoRow {
+    flex-direction: column;
+    gap: 4px;
+  }
+  
+  .infoRow label {
+    width: auto;
+  }
+  
+  .card {
+    padding: 20px;
+  }
+}

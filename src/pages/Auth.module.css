@@ -1,0 +1,108 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eef1f7;
+  padding: 20px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 32px;
+  width: 100%;
+  max-width: 370px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.title {
+  font-size: 23px;
+  font-weight: 600;
+  text-align: center;
+  color: #1f1f1f;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #888;
+  margin-bottom: 22px;
+  font-size: 13px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.formGroup label {
+  font-size: 12px;
+  color: #555;
+}
+
+.formGroup input {
+  padding: 11px;
+  border-radius: 7px;
+  border: 1px solid #d6d6d6;
+  font-size: 14px;
+  transition: 0.15s;
+}
+
+.formGroup input:focus {
+  outline: none;
+  border-color: #4a6cf7;
+  background: #f9fbff;
+}
+
+.button {
+  margin-top: 12px;
+  background: #5a67d8;
+  color: white;
+  padding: 11px;
+  border-radius: 7px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.button:hover {
+  background: #4c51bf;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.switchButton {
+  background: none;
+  border: none;
+  color: #5a67d8;
+  margin-top: 16px;
+  cursor: pointer;
+  font-size: 13px;
+  text-align: center;
+}
+
+.switchButton:hover {
+  text-decoration: underline;
+}
+
+.error {
+  background: #fff2f2;
+  color: #d63031;
+  padding: 9px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  font-size: 13px;
+  text-align: center;
+}
